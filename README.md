@@ -21,7 +21,7 @@ npm run build    # production build in dist/
 ```
 
 ## Deploy
-GitHub Pages via the workflow in `.github/workflows/deploy.yml` (builds on every push to `main`).
+GitHub Pages from the `gh-pages` branch, which holds the built `dist/` folder. To redeploy: `npm run deploy`.
 
 ## Origin
 The techniques were picked from a reference analysis of 24 short design videos (roast-dial theming, pinned scroll steps, drag rail, wavy dividers). The design, code, copy and illustrations here are original.
